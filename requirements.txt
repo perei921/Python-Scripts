@@ -1,0 +1,6 @@
+requests
+pycryptodome
+selenium
+python-Wappalyzer
+urllib3
+streamlit
